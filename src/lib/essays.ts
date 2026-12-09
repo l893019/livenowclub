@@ -120,6 +120,7 @@ const IMAGE_MAP: Record<string, string> = {
   "what-are-you-waiting-for": "what-are-you-waiting-for-header.jpeg",
   "i-go-to-burning-man-for-the-quiet": "i-go-to-burning-man-for-the-quiet-header.jpeg",
   "becoming-the-deer": "becoming-the-deer-header.jpeg",
+  "lost-in-the-making": "lost-in-the-making-header.jpeg",
 };
 
 // Where the site slug differs from the actual Substack post slug
