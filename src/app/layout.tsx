@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "The Live Now Club | Louise Ireland",
   description: "Essays and poems on life, love, cancer, and the relentless pursuit of joy and whimsy despite it all.",
   keywords: ["essays", "cancer", "memoir", "poetry", "life", "mortality", "Louise Ireland"],
-  authors: [{ name: "Louise Ireland" }],
+  authors: [{ name: "Louise Ireland", url: "https://louiseireland.com" }],
   icons: {
     icon: [
       { url: "/favicon-16.png", sizes: "16x16", type: "image/png" },

@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-inner">
         <p className="text-caption">
-          &copy; {new Date().getFullYear()} Louise Ireland
+          &copy; {new Date().getFullYear()} <a className="author-site-link" href="https://louiseireland.com" target="_blank" rel="noopener noreferrer">Louise Ireland</a>
         </p>
         <div className="footer-links">
           <Link href="/read" className="footer-link">

@@ -121,7 +121,7 @@ export default function CancerGuideShell({ page, label, title, bodyHtml, parts, 
           <Link href="/wonder">Wonder</Link>
           <Link href="/connect">Connect</Link>
         </nav>
-        <p className="footer-copy">&copy; 2026 Louise Ireland</p>
+        <p className="footer-copy">&copy; 2026 <a className="author-site-link" href="https://louiseireland.com" target="_blank" rel="noopener noreferrer">Louise Ireland</a></p>
       </footer>
 
       <style jsx>{`

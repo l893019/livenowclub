@@ -244,7 +244,7 @@ export default function EssayContent({ essay, relatedEssays = [], storyArc = nul
             <Link href="/connect">Connect</Link>
             <Link href="/philosophy">Philosophy</Link>
           </nav>
-          <p className="essay-footer-copy">&copy; 2026 Louise Ireland</p>
+          <p className="essay-footer-copy">&copy; 2026 <a className="author-site-link" href="https://louiseireland.com" target="_blank" rel="noopener noreferrer">Louise Ireland</a></p>
         </footer>
       </div>
 

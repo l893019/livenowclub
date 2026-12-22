@@ -7495,3 +7495,9 @@ p {
     padding: var(--space-8) var(--page-margin-mobile);
   }
 }
+
+/* Author name in page footers links to louiseireland.com; unchanged at rest, underlined on hover */
+.author-site-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
