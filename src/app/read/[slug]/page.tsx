@@ -56,12 +56,21 @@ export default async function EssayPage({ params }: Props) {
     "@type": "Article",
     headline: essay.title,
     description: essay.excerpt,
-    image: essay.image ? `https://livenowclub.vercel.app${essay.image}` : undefined,
+    image: essay.image ? `https://livenowclub.com${essay.image}` : undefined,
     datePublished: essay.date,
+    url: `https://livenowclub.com/read/${slug}`,
+    mainEntityOfPage: `https://livenowclub.com/read/${slug}`,
     author: {
       "@type": "Person",
+      "@id": "https://louiseireland.com/#louise",
       name: "Louise Ireland",
-      url: "https://livenowclub.vercel.app/about",
+      url: "https://louiseireland.com/",
+      sameAs: ["https://livenowclub.com/about", "https://louiseireland.substack.com/"],
+    },
+    publisher: {
+      "@type": "Organization",
+      name: "The Live Now Club",
+      url: "https://livenowclub.com",
     },
   };
 

@@ -19,7 +19,7 @@ export const metadata = {
     description:
       "My rules for living fully.",
     type: "website",
-    url: "https://livenowclub.vercel.app/philosophy",
+    url: "https://livenowclub.com/philosophy",
   },
 };
 

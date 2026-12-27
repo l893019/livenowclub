@@ -92,7 +92,9 @@ const jsonLd = {
   dateModified: "2026-07-07",
   author: {
     "@type": "Person",
+    "@id": "https://louiseireland.com/#louise",
     name: "Louise Ireland",
+    url: "https://louiseireland.com/",
     description: "Cervical cancer survivor and author",
   },
   publisher: {
